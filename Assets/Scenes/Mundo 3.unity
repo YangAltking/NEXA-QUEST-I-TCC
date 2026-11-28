@@ -3628,7 +3628,7 @@ MonoBehaviour:
   botaoFecharAviso: {fileID: 0}
   chaveMundo3: Mundo3Concluido
   chaveProximoMundoLiberado: Mundo3Finalizado
-  nomeCenaDestino: SelecaoFases
+  nomeCenaDestino: Menu de fases
   teclaInteracao: 19
 --- !u!1 &1681948844
 GameObject:

@@ -3230,7 +3230,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1461986934}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -3239,7 +3239,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -62.765564, y: 11.162701}
+  m_AnchoredPosition: {x: -62.765472, y: 11.16272}
   m_SizeDelta: {x: 937.5206, y: 707.6747}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1578339235
@@ -3910,12 +3910,12 @@ RectTransform:
   - {fileID: 806220593}
   - {fileID: 520590986}
   - {fileID: 864639423}
+  - {fileID: 1461986935}
   - {fileID: 710105104}
   - {fileID: 906731319}
   - {fileID: 661088251}
   - {fileID: 1740167095}
   - {fileID: 782662593}
-  - {fileID: 1461986935}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -4012,7 +4012,7 @@ MonoBehaviour:
   embaralharOrdem: 1
   prefabPostIt: {fileID: 1878376950}
   areaSpawn: {fileID: 1461986935}
-  intervaloSpawn: 3
+  intervaloSpawn: 2
   textoContadorPostIts: {fileID: 0}
   barraEstresse: {fileID: 710105105}
   estresseMaximo: 10
@@ -4103,23 +4103,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 820.9048
+      value: 33.374817
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 503.07416
+      value: 100.63092
       objectReference: {fileID: 0}
     - target: {fileID: 3452775179891757290, guid: b4867ac546334da4388ca836d598e10e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -4520,5 +4520,5 @@ SceneRoots:
   - {fileID: 361817779}
   - {fileID: 872428932}
   - {fileID: 1679971358}
-  - {fileID: 1842622254}
   - {fileID: 1878376949}
+  - {fileID: 1842622254}

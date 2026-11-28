@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 using TMPro;
 using System.Collections.Generic;
 using System.Collections;
@@ -74,7 +75,7 @@ public class GerenciadorMundo3 : MonoBehaviour
     public GameObject painelDerrota;
     public GameObject painelVitoria;
     public string chaveConclusao = "Mundo3Concluido";
-    public string nomeProximaCena = "Mundo3";
+    public string nomeProximaCena = "Mundo 3";
 
     private bool jogoAtivo = true;
 
@@ -97,6 +98,13 @@ public class GerenciadorMundo3 : MonoBehaviour
 
     void Update()
     {
+        // Atalho opcional compatível com o novo Input System: volta para o Mundo 3 ao apertar ESC
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            VoltarParaMapa();
+            return;
+        }
+
         if (!jogoAtivo) return;
 
         tempoRestante -= Time.deltaTime;
@@ -291,5 +299,11 @@ public class GerenciadorMundo3 : MonoBehaviour
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(nomeProximaCena);
+    }
+
+    public void VoltarParaMapa()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Mundo 3");
     }
 }

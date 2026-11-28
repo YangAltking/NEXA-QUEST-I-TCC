@@ -623,7 +623,7 @@ MonoBehaviour:
   mostrarRodadasRestantes: 1
   textoCronometro: {fileID: 1362078944}
   tempoInicialSegundos: 300
-  penalidadeErroSegundos: 40
+  penalidadeErroSegundos: 60
   imagemFotoRemetente: {fileID: 1927608200}
   textoNomeRemetente: {fileID: 418967410}
   textoEnderecoEmail: {fileID: 210848185}
@@ -5176,7 +5176,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 118297259}
         m_TargetAssemblyTypeName: GerenciadorMundo3, Assembly-CSharp
-        m_MethodName: IrProximaFase
+        m_MethodName: VoltarParaMapa
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
