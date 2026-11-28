@@ -1,0 +1,1765 @@
+fileFormatVersion: 2
+guid: 3b0b015b8229f5a49ade5622174849d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1240340403253163639
+    second: Design sem nome (3)_0
+  - first:
+      213: 6414309533097282543
+    second: Design sem nome (3)_1
+  - first:
+      213: 5804400587818023424
+    second: Design sem nome (3)_2
+  - first:
+      213: -2872790810028627694
+    second: Design sem nome (3)_3
+  - first:
+      213: -9079954343309422537
+    second: Design sem nome (3)_4
+  - first:
+      213: 9045318137688987167
+    second: Design sem nome (3)_5
+  - first:
+      213: -8810910108645148152
+    second: Design sem nome (3)_6
+  - first:
+      213: 1618893940366625792
+    second: Design sem nome (3)_7
+  - first:
+      213: -9056422892068009979
+    second: Design sem nome (3)_8
+  - first:
+      213: -6148070765889252452
+    second: Design sem nome (3)_9
+  - first:
+      213: -942777816933483303
+    second: Design sem nome (3)_10
+  - first:
+      213: 4708146726015303402
+    second: Design sem nome (3)_11
+  - first:
+      213: -8108785195327465426
+    second: Design sem nome (3)_12
+  - first:
+      213: 7103169776566180190
+    second: Design sem nome (3)_13
+  - first:
+      213: 8168202336905023837
+    second: Design sem nome (3)_14
+  - first:
+      213: 419463565272328328
+    second: Design sem nome (3)_15
+  - first:
+      213: 7166573440664166484
+    second: Design sem nome (3)_16
+  - first:
+      213: 6372267510653919897
+    second: Design sem nome (3)_17
+  - first:
+      213: 7396632367108852703
+    second: Design sem nome (3)_18
+  - first:
+      213: -2396713636686799560
+    second: Design sem nome (3)_19
+  - first:
+      213: 8386217737355525812
+    second: Design sem nome (3)_20
+  - first:
+      213: 858668849743382635
+    second: Design sem nome (3)_21
+  - first:
+      213: 2259887231053354482
+    second: Design sem nome (3)_22
+  - first:
+      213: -8620105520845287629
+    second: Design sem nome (3)_23
+  - first:
+      213: -150187409807687242
+    second: Design sem nome (3)_24
+  - first:
+      213: 5106616306102047249
+    second: Design sem nome (3)_25
+  - first:
+      213: 6580985876354580825
+    second: Design sem nome (3)_26
+  - first:
+      213: 4624992960093085535
+    second: Design sem nome (3)_27
+  - first:
+      213: -2197559832154582338
+    second: Design sem nome (3)_28
+  - first:
+      213: -8582553849538806991
+    second: Design sem nome (3)_29
+  - first:
+      213: -2242585128147309281
+    second: Design sem nome (3)_30
+  - first:
+      213: 8974504643433610734
+    second: Design sem nome (3)_31
+  - first:
+      213: -193841904025317757
+    second: Design sem nome (3)_32
+  - first:
+      213: 7014981508037097964
+    second: Design sem nome (3)_33
+  - first:
+      213: -5627199249832209450
+    second: Design sem nome (3)_34
+  - first:
+      213: 3726897773516108916
+    second: Design sem nome (3)_35
+  - first:
+      213: 6986217304896042695
+    second: Design sem nome (3)_36
+  - first:
+      213: -7275664607516526633
+    second: Design sem nome (3)_37
+  - first:
+      213: 4975466030004459619
+    second: Design sem nome (3)_38
+  - first:
+      213: -5369686385565356170
+    second: Design sem nome (3)_39
+  - first:
+      213: -7892172110132346602
+    second: Design sem nome (3)_40
+  - first:
+      213: 2265010205558010212
+    second: Design sem nome (3)_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Design sem nome (3)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989c78f89fc69cee0800000000000000
+      internalID: -1240340403253163639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb4aaf2984340950800000000000000
+      internalID: 6414309533097282543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a36f2e49f5d8050800000000000000
+      internalID: 5804400587818023424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219ac3e9afbc128d0800000000000000
+      internalID: -2872790810028627694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d646e1a58df180800000000000000
+      internalID: -9079954343309422537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16995d0cec678d70800000000000000
+      internalID: 9045318137688987167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80abe4a30fb59b580800000000000000
+      internalID: -8810910108645148152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cc5942677777610800000000000000
+      internalID: 1618893940366625792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_8
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5080296dc5f115280800000000000000
+      internalID: -9056422892068009979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_9
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c931539563aadaaa0800000000000000
+      internalID: -6148070765889252452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_10
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 2863
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcbf8f02949ae2f0800000000000000
+      internalID: -942777816933483303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee7f82a082b65140800000000000000
+      internalID: 4708146726015303402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e285f88b3dec77f80800000000000000
+      internalID: -8108785195327465426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_13
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59948f0747839260800000000000000
+      internalID: 7103169776566180190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d515db89fb84b5170800000000000000
+      internalID: 8168202336905023837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_15
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888a644e3eb32d500800000000000000
+      internalID: 419463565272328328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_16
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450698bf298c47360800000000000000
+      internalID: 7166573440664166484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_17
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9922a4a0a87de6850800000000000000
+      internalID: 6372267510653919897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_18
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb0ea7e2fd16a660800000000000000
+      internalID: 7396632367108852703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_19
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dd2f055a92dbed0800000000000000
+      internalID: -2396713636686799560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_20
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bef72c9994d16470800000000000000
+      internalID: 8386217737355525812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_21
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 2351
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68c5a8f4ca9aeb00800000000000000
+      internalID: 858668849743382635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f55067967bbc5f10800000000000000
+      internalID: 2259887231053354482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_23
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f02a733bb3f5880800000000000000
+      internalID: -8620105520845287629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b14da4b85d6aedf0800000000000000
+      internalID: -150187409807687242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_25
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1121e6179785ed640800000000000000
+      internalID: 5106616306102047249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_26
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9514af779cb545b50800000000000000
+      internalID: 6580985876354580825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_27
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fd70bc7964f2040800000000000000
+      internalID: 4624992960093085535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_28
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb252cfc9f2b081e0800000000000000
+      internalID: -2197559832154582338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_29
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bf3940fb4a4e880800000000000000
+      internalID: -8582553849538806991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_30
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1da43a25bcb0e0e0800000000000000
+      internalID: -2242585128147309281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_31
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed34fa9c68db8c70800000000000000
+      internalID: 8974504643433610734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_32
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 1839
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e4cf7b0d55f4df0800000000000000
+      internalID: -193841904025317757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce93c7cb3883a5160800000000000000
+      internalID: 7014981508037097964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_34
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d31861b81c28e1b0800000000000000
+      internalID: -5627199249832209450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_35
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4743f9077c998b330800000000000000
+      internalID: 3726897773516108916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_36
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6f30ecf9704f060800000000000000
+      internalID: 6986217304896042695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_37
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7781c6695a70b90800000000000000
+      internalID: -7275664607516526633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_38
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368507e3ef76c0540800000000000000
+      internalID: 4975466030004459619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_39
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f2021aeaa0b75b0800000000000000
+      internalID: -5369686385565356170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_40
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6110155c74f597290800000000000000
+      internalID: -7892172110132346602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_41
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4617bea08ceee6f10800000000000000
+      internalID: 2265010205558010212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_42
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90614ffbe7d735949a348deb033f1bd7
+      internalID: -1974744098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_43
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 1327
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1e32f7f1be92647a14477953d394f4
+      internalID: -1162304836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d0a8b60bb12ff94cbf5a08de9b85e8d
+      internalID: -371739560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_45
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb43f705bd013e47aef8822adaeb8f2
+      internalID: 1813808832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_46
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f9070831d99e940ae91a2f98dad8ac
+      internalID: -1984024873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_47
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86be8de7372a0c547be9fa0961ed82c3
+      internalID: -1808749762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_48
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730799e43b086ce43b0fdf1ac5e070e3
+      internalID: 530723315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_49
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5703982ef8f48e54191e15e59cb89090
+      internalID: -187322046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_50
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d1ccbff9c1078649999af8035a32f3c
+      internalID: -604360487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_51
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d745b37a22927794286c47c970308910
+      internalID: 645792542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_52
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f61c18fc0b26a543ad15b2a5547e3df
+      internalID: 664981376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_53
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aaa04c35f9804a44ae1a90589d70cfe
+      internalID: -166703551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_54
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 815
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4de27399a907b54d89675795d3d82ec
+      internalID: -1904946756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3feedef7b1f18445abcb54cf3151f16
+      internalID: 573881826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_56
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0b481bf02468a4c87cbf80fd610183
+      internalID: -1738607198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_57
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3552636720813d44b85b919ff9580ba7
+      internalID: -361118611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_58
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b4f35925c54d047955cb39a04f3990
+      internalID: -1684307191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_59
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97936f062157c944cbe574f5657083fd
+      internalID: -878656035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_60
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb7575bcfbad2f419316191a08cd8ca
+      internalID: -1857157810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_61
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f97c0b601499b243b014ad4c60d9caf
+      internalID: -1875431309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_62
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9767bd58a11a90a48891db6734c4a0ed
+      internalID: -558200132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_63
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d6ea1dd6d7f5343909ecee26d26a01
+      internalID: -1432613857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_64
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba03163876684fe4eab9077cfeda4c52
+      internalID: -1130232927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design sem nome (3)_65
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 303
+        width: 512
+        height: 512
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1290ed5a82b923429a660e0fa8e3d9e
+      internalID: -1377245533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55e856c5776bb7f4db179aef97940d15
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Design sem nome (3)_0: -1240340403253163639
+      Design sem nome (3)_1: 6414309533097282543
+      Design sem nome (3)_10: -942777816933483303
+      Design sem nome (3)_11: 4708146726015303402
+      Design sem nome (3)_12: -8108785195327465426
+      Design sem nome (3)_13: 7103169776566180190
+      Design sem nome (3)_14: 8168202336905023837
+      Design sem nome (3)_15: 419463565272328328
+      Design sem nome (3)_16: 7166573440664166484
+      Design sem nome (3)_17: 6372267510653919897
+      Design sem nome (3)_18: 7396632367108852703
+      Design sem nome (3)_19: -2396713636686799560
+      Design sem nome (3)_2: 5804400587818023424
+      Design sem nome (3)_20: 8386217737355525812
+      Design sem nome (3)_21: 858668849743382635
+      Design sem nome (3)_22: 2259887231053354482
+      Design sem nome (3)_23: -8620105520845287629
+      Design sem nome (3)_24: -150187409807687242
+      Design sem nome (3)_25: 5106616306102047249
+      Design sem nome (3)_26: 6580985876354580825
+      Design sem nome (3)_27: 4624992960093085535
+      Design sem nome (3)_28: -2197559832154582338
+      Design sem nome (3)_29: -8582553849538806991
+      Design sem nome (3)_3: -2872790810028627694
+      Design sem nome (3)_30: -2242585128147309281
+      Design sem nome (3)_31: 8974504643433610734
+      Design sem nome (3)_32: -193841904025317757
+      Design sem nome (3)_33: 7014981508037097964
+      Design sem nome (3)_34: -5627199249832209450
+      Design sem nome (3)_35: 3726897773516108916
+      Design sem nome (3)_36: 6986217304896042695
+      Design sem nome (3)_37: -7275664607516526633
+      Design sem nome (3)_38: 4975466030004459619
+      Design sem nome (3)_39: -5369686385565356170
+      Design sem nome (3)_4: -9079954343309422537
+      Design sem nome (3)_40: -7892172110132346602
+      Design sem nome (3)_41: 2265010205558010212
+      Design sem nome (3)_42: -1974744098
+      Design sem nome (3)_43: -1162304836
+      Design sem nome (3)_44: -371739560
+      Design sem nome (3)_45: 1813808832
+      Design sem nome (3)_46: -1984024873
+      Design sem nome (3)_47: -1808749762
+      Design sem nome (3)_48: 530723315
+      Design sem nome (3)_49: -187322046
+      Design sem nome (3)_5: 9045318137688987167
+      Design sem nome (3)_50: -604360487
+      Design sem nome (3)_51: 645792542
+      Design sem nome (3)_52: 664981376
+      Design sem nome (3)_53: -166703551
+      Design sem nome (3)_54: -1904946756
+      Design sem nome (3)_55: 573881826
+      Design sem nome (3)_56: -1738607198
+      Design sem nome (3)_57: -361118611
+      Design sem nome (3)_58: -1684307191
+      Design sem nome (3)_59: -878656035
+      Design sem nome (3)_6: -8810910108645148152
+      Design sem nome (3)_60: -1857157810
+      Design sem nome (3)_61: -1875431309
+      Design sem nome (3)_62: -558200132
+      Design sem nome (3)_63: -1432613857
+      Design sem nome (3)_64: -1130232927
+      Design sem nome (3)_65: -1377245533
+      Design sem nome (3)_7: 1618893940366625792
+      Design sem nome (3)_8: -9056422892068009979
+      Design sem nome (3)_9: -6148070765889252452
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
